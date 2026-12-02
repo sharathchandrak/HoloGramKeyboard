@@ -1,0 +1,28 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Packaging / virtual environments
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Runtime local calibration, downloaded model weights & recorded sessions
+data/*.npy
+data/*.json
+models/*.task
+sessions/
+
+# Editor / OS local files
+.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db

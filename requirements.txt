@@ -1,0 +1,8 @@
+# Hologram Keyboard - verified working versions
+# Install with: pip install -r requirements.txt
+# Note: install EITHER opencv-python OR opencv-contrib-python, not both.
+mediapipe==1.2.3
+numpy==2.5.5
+opencv-python==5.1.0.95
+pygame-ce==2.5.8
+pynput==1.8.2
